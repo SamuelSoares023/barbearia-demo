@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Demonstração: Barbearia Santana</title>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#122b39;--creme:#f3ead8;--vermelho:#b83a2e;--latao:#d4a24c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Karla,system-ui,sans-serif;background:var(--creme);color:var(--azul);line-height:1.55;padding-bottom:84px}
+h1,h2{font-family:'Alfa Slab One',Georgia,serif;font-weight:400;line-height:1.05}
+.aviso{background:var(--latao);text-align:center;font-size:.8rem;font-weight:700;padding:8px 16px}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+header{background:var(--azul);color:var(--creme);padding:56px 0 48px}
+header h1{font-size:clamp(2.8rem,13vw,5.5rem)}
+header p{margin-top:16px;font-size:1.15rem}
+.status{display:inline-block;margin-top:20px;border:1px solid var(--latao);color:var(--latao);padding:6px 12px;border-radius:99px;font-size:.9rem;font-weight:700}
+.poste{height:14px;background:repeating-linear-gradient(135deg,var(--vermelho) 0 18px,var(--creme) 18px 30px,#2c5f8a 30px 48px,var(--creme) 48px 60px)}
+section{padding:48px 0 0}
+h2{font-size:1.8rem;margin-bottom:18px}
+ul{list-style:none}
+li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:2px dotted rgba(18,43,57,.3)}
+li span:last-child{font-weight:700;text-align:right}
+.nota{font-size:.85rem;opacity:.75;margin-top:10px}
+.link{display:inline-block;margin-top:14px;color:var(--vermelho);font-weight:700}
+footer{margin-top:56px;padding:24px 20px;text-align:center;font-size:.85rem;border-top:2px solid var(--azul)}
+.cta{position:fixed;left:16px;right:16px;bottom:16px;max-width:680px;margin:0 auto;background:var(--vermelho);color:#fff;text-align:center;text-decoration:none;font-weight:700;font-size:1.1rem;padding:16px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+a:focus-visible{outline:3px solid var(--latao);outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="aviso">Demonstração de proposta. Este não é o site oficial da barbearia.</div>
+<header><div class="wrap">
+<h1>Barbearia<br>Santana</h1>
+<p>Corte e barba na Vila Helena, em Sorocaba.</p>
+<span class="status" id="status">Terça a sábado</span>
+</div></header>
+<div class="poste"></div>
+<main class="wrap">
+<section>
+<h2>Serviços</h2>
+<ul>
+<li><span>Corte masculino</span><span>a definir</span></li>
+<li><span>Barba</span><span>a definir</span></li>
+<li><span>Corte + barba</span><span>a definir</span></li>
+</ul>
+<p class="nota">Serviços de exemplo. Os nomes e preços reais entram com a sua confirmação.</p>
+</section>
+<section>
+<h2>Horários</h2>
+<ul>
+<li><span>Terça a sexta</span><span>10h às 20h</span></li>
+<li><span>Sábado</span><span>9h às 18h</span></li>
+<li><span>Domingo e segunda</span><span>Fechado</span></li>
+</ul>
+</section>
+<section>
+<h2>Onde fica</h2>
+<p>R. Belo Horizonte, 1125, Vila Helena<br>Sorocaba, SP</p>
+<a class="link" href="https://www.google.com/maps/search/?api=1&query=Barbearia+Santana+R.+Belo+Horizonte+1125+Sorocaba" target="_blank" rel="noopener">Abrir no mapa →</a>
+</section>
+</main>
+<footer>Proposta de site preparada para a Barbearia Santana.</footer>
+<a class="cta" href="https://wa.me/5515991971244?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+<script>
+const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+const h=+p.hour+p.minute/60, faixa={Tue:[10,20],Wed:[10,20],Thu:[10,20],Fri:[10,20],Sat:[9,18]}[p.weekday];
+document.getElementById('status').textContent=faixa&&h>=faixa[0]&&h<faixa[1]?'Aberto agora, até '+faixa[1]+'h':'Fechado agora';
+</script>
+</body>
+</html>
