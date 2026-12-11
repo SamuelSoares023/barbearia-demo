@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0e0c0b">
+<title>Demonstração: Barbearia Brooklin</title>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Karla:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--noite:#0e0c0b;--couro:#1b1715;--creme:#f5ecdb;--ouro:#e0a93f;--verm:#c8372d;--azul:#2d5f91}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:Karla,system-ui,sans-serif;background:var(--noite);color:var(--creme);line-height:1.5;padding-bottom:92px;overflow-x:hidden}
+h1,h2,.num{font-family:'Alfa Slab One',Rockwell,Georgia,serif;font-weight:400;line-height:1}
+.aviso{background:var(--ouro);color:var(--noite);text-align:center;font-size:.75rem;font-weight:800;padding:7px 16px}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header{position:relative;overflow:hidden;padding:44px 0 52px;background:radial-gradient(120% 80% at 80% 0,#4a2a17 0,transparent 60%),var(--noite)}
+.poste{position:absolute;right:max(18px,calc(50% - 360px));top:24px;width:34px;height:70px;border-radius:6px;border:3px solid var(--creme);background:repeating-linear-gradient(135deg,var(--verm) 0 14px,var(--creme) 14px 28px,var(--azul) 28px 42px,var(--creme) 42px 56px);background-size:100% 79px;animation:gira 1.6s linear infinite}
+.poste:before,.poste:after{content:"";position:absolute;left:-8px;right:-8px;height:16px;border-radius:9px;background:var(--ouro)}
+.poste:before{top:-18px}.poste:after{bottom:-18px}
+@keyframes gira{to{background-position:0 79px}}
+.local{font-weight:800;color:var(--ouro);margin-bottom:18px;max-width:70%}
+h1 small{display:block;font-size:clamp(1.5rem,6vw,2.4rem);margin-bottom:6px}
+h1{font-size:clamp(3rem,16vw,8rem);color:var(--creme)}
+h1 em{display:block;font-style:normal;color:var(--ouro);text-shadow:4px 4px 0 var(--verm)}
+.sub{font-size:1.35rem;font-weight:700;margin:24px 0 20px;max-width:20ch}
+.selos{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.selo{background:var(--couro);border:1px solid #4a403a;border-radius:99px;padding:8px 14px;font-weight:700;font-size:.9rem}
+.selo b{color:var(--ouro)}
+.btn{display:inline-block;background:var(--verm);color:#fff;font:800 1.15rem Karla,system-ui,sans-serif;text-decoration:none;border:0;border-radius:12px;padding:17px 26px;cursor:pointer;box-shadow:0 5px 0 #7c1d17}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #7c1d17}
+.faixa{background:var(--ouro);color:var(--noite);overflow:hidden;white-space:nowrap;transform:rotate(-2deg) scale(1.03);padding:10px 0}
+.faixa div{display:inline-block;font:400 1.4rem 'Alfa Slab One',Rockwell,serif;animation:corre 18s linear infinite}
+@keyframes corre{to{transform:translateX(-50%)}}
+section{padding:56px 0 0}
+h2{font-size:clamp(2rem,9vw,3rem);margin-bottom:8px}
+.lead{opacity:.8;margin-bottom:22px}
+.passo{font-weight:800;margin:20px 0 10px;color:var(--ouro)}
+.op{display:flex;flex-wrap:wrap;gap:10px}
+.op button{font:700 1rem Karla,system-ui,sans-serif;background:var(--couro);color:var(--creme);border:2px solid #4a403a;border-radius:12px;padding:13px 16px;cursor:pointer}
+.op button[aria-pressed=true]{background:var(--creme);border-color:var(--ouro);color:var(--noite)}
+#servicos button{flex:1 1 100%;display:flex;align-items:center;gap:14px;text-align:left;font-size:1.15rem}
+svg{width:34px;height:34px;flex:none;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.resumo{margin:24px 0 16px;padding:16px;border:2px dashed var(--ouro);border-radius:12px;font-weight:700}
+.agenda .btn{width:100%;text-align:center}
+.nota{font-size:.85rem;opacity:.7;margin-top:14px}
+.horas{background:var(--creme);color:var(--noite);border-radius:18px;padding:8px 20px}
+.horas p{display:flex;justify-content:space-between;gap:12px;padding:16px 0;border-bottom:2px dotted #a99c86;font-weight:700}
+.horas p:last-child{border:0}
+footer{text-align:center;font-size:.8rem;opacity:.65;padding:48px 20px 0}
+.fixo{position:fixed;left:16px;right:16px;bottom:14px;max-width:720px;margin:0 auto;text-align:center;z-index:2}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="aviso">Demonstração de proposta. Não é o site oficial.</div>
+<header>
+<div class="poste" aria-hidden="true"></div>
+<div class="wrap">
+<p class="local">Laranjeiras · Sorocaba</p>
+<h1><small>Barbearia</small><em>Brooklin</em></h1>
+<p class="sub">Seu corte na régua, com hora marcada.</p>
+<div class="selos">
+<span class="selo"><b>★ 5,0</b> no Google · 48 avaliações</span>
+<span class="selo" id="status">Terça a sábado</span>
+</div>
+<a class="btn" href="#agendar">Escolher meu horário</a>
+</div>
+</header>
+<div style="overflow:hidden;padding:14px 0;margin:-14px 0"><div class="faixa" aria-hidden="true"><div>CABELO ✦ BARBA ✦ ESTILO ✦ CABELO ✦ BARBA ✦ ESTILO ✦&nbsp;</div><div>CABELO ✦ BARBA ✦ ESTILO ✦ CABELO ✦ BARBA ✦ ESTILO ✦&nbsp;</div></div></div>
+<main class="wrap">
+<section class="agenda" id="agendar">
+<h2>Agende em 3 toques</h2>
+<p class="lead">Escolha e envie o pedido pronto pelo WhatsApp.</p>
+<p class="passo">1. Serviço</p>
+<div class="op" id="servicos">
+<button aria-pressed="true" data-v="Corte"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="8" cy="9" r="4"/><circle cx="8" cy="23" r="4"/><path d="M11.5 11 28 23M11.5 21 28 9"/></svg>Corte</button>
+<button aria-pressed="false" data-v="Barba"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 8c0 12 5 19 11 19s11-7 11-19c-3 6-7 6-11 4-4 2-8 2-11-4ZM12 19c3 2 5 2 8 0"/></svg>Barba</button>
+<button aria-pressed="false" data-v="Corte + barba"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 3 4 8.500 9 1-7 6 2 9-8-4.500-8 4.500 2-9-7-6 9-1Z"/></svg>Corte + barba</button>
+</div>
+<p class="passo">2. Dia</p><div class="op" id="dias"></div>
+<p class="passo">3. Horário</p><div class="op" id="horarios"></div>
+<p class="resumo" id="resumo" aria-live="polite"></p>
+<a class="btn" id="enviar" target="_blank" rel="noopener">Pedir esse horário</a>
+<p class="nota">O horário vale depois da confirmação da barbearia. Serviços de exemplo.</p>
+</section>
+<section>
+<h2>Quando abrimos</h2>
+<div class="horas">
+<p><span>Terça a quinta</span><span>9h às 12h e 13h às 20h</span></p>
+<p><span>Sexta e sábado</span><span>9h às 20h</span></p>
+<p><span>Domingo e segunda</span><span>Fechado</span></p>
+</div>
+</section>
+<section>
+<h2>Chega mais</h2>
+<p class="lead">R. Manoel Peres, 296, Laranjeiras, Sorocaba, SP</p>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Barbearia+Brooklin+R.+Manoel+Peres+296+Sorocaba" target="_blank" rel="noopener">Ver rota no mapa</a>
+</section>
+</main>
+<footer>Proposta de site preparada para a Barbearia Brooklin. Nota do Google consultada em 11/12/2026.</footer>
+<a class="btn fixo" href="#agendar" id="fixo">Agendar agora</a>
+<script>
+const $=id=>document.getElementById(id);
+const H={2:[9,20],3:[9,20],4:[9,20],5:[9,20],6:[9,20]};
+const almoco=(dia,h)=>dia>=2&&dia<=4&&h>=12&&h<13;
+const N=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
+const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,+x.value]));
+const hoje=new Date(Date.UTC(p.year,p.month-1,p.day)), agora=p.hour+p.minute/60;
+const f=H[hoje.getUTCDay()];
+$('status').textContent=f&&agora>=f[0]&&agora<f[1]&&!almoco(hoje.getUTCDay(),agora)?'🟢 Aberto agora':'Fechado agora';
+const slots=(d,i)=>{const [a,z]=H[d.getUTCDay()];const r=[];for(let h=a;h<z;h++)if((i>0||h>agora)&&!almoco(d.getUTCDay(),h))r.push(h+':00');return r};
+const dias=[];for(let i=0;dias.length<5&&i<14;i++){const d=new Date(+hoje+i*864e5);if(H[d.getUTCDay()]&&slots(d,i).length)dias.push({d,i,t:(i===0?'Hoje':N[d.getUTCDay()])+' '+String(d.getUTCDate()).padStart(2,'0')+'/'+String(d.getUTCMonth()+1).padStart(2,'0')})}
+let serv='Corte',dia=dias[0],hora=null;
+function opcoes(el,itens,sel,fn){el.replaceChildren(...itens.map(([t,v])=>{const b=document.createElement('button');b.textContent=t;b.setAttribute('aria-pressed',v===sel);b.onclick=()=>fn(v);return b}))}
+function render(){
+ opcoes($('dias'),dias.map(x=>[x.t,x]),dia,v=>{dia=v;hora=null;render()});
+ const s=slots(dia.d,dia.i);if(!s.includes(hora))hora=s[0];
+ opcoes($('horarios'),s.map(h=>[h,h]),hora,v=>{hora=v;render()});
+ $('resumo').textContent=serv+' · '+dia.t+' · '+hora;
+ const dt=dia.t.replace('Hoje','hoje,');
+ $('enviar').href='https://wa.me/5515997396695?text='+encodeURIComponent('Olá! Quero agendar: '+serv+', '+dt+' às '+hora+'. Esse horário está livre?');
+}
+$('servicos').querySelectorAll('button').forEach(b=>b.onclick=()=>{serv=b.dataset.v;$('servicos').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
+render();
+new IntersectionObserver(e=>$('fixo').style.display=e[0].isIntersecting?'none':'',{threshold:0}).observe($('agendar'));
+</script>
+</body>
+</html>
