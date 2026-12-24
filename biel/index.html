@@ -111,7 +111,8 @@ const hoje=new Date(Date.UTC(p.year,p.month-1,p.day)), agora=p.hour+p.minute/60;
 const f=H[hoje.getUTCDay()];
 $('status').textContent=f&&agora>=f[0]&&agora<f[1]&&!almoco(hoje.getUTCDay(),agora)?'🟢 Aberto agora':'Fechado agora';
 const slots=(d,i)=>{const [a,z]=H[d.getUTCDay()];const r=[];for(let h=a;h<z;h++)if((i>0||h>agora)&&!almoco(d.getUTCDay(),h))r.push(h+':00');return r};
-const dias=[];for(let i=0;dias.length<5&&i<14;i++){const d=new Date(+hoje+i*864e5);if(H[d.getUTCDay()]&&slots(d,i).length)dias.push({d,i,t:(i===0?'Hoje':N[d.getUTCDay()])+' '+String(d.getUTCDate()).padStart(2,'0')+'/'+String(d.getUTCMonth()+1).padStart(2,'0')})}
+const feriado=d=>[[11,25],[0,1]].some(([m,x])=>d.getUTCMonth()===m&&d.getUTCDate()===x);
+const dias=[];for(let i=0;dias.length<5&&i<14;i++){const d=new Date(+hoje+i*864e5);if(H[d.getUTCDay()]&&!feriado(d)&&slots(d,i).length)dias.push({d,i,t:(i===0?'Hoje':N[d.getUTCDay()])+' '+String(d.getUTCDate()).padStart(2,'0')+'/'+String(d.getUTCMonth()+1).padStart(2,'0')})}
 let serv='Corte',dia=dias[0],hora=null;
 function opcoes(el,itens,sel,fn){el.replaceChildren(...itens.map(([t,v])=>{const b=document.createElement('button');b.textContent=t;b.setAttribute('aria-pressed',v===sel);b.onclick=()=>fn(v);return b}))}
 function render(){
