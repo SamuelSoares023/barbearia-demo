@@ -32,7 +32,25 @@ figcaption{display:none}.legenda{text-align:center;font-size:.9rem;opacity:.7;ma
 .passos div:before{counter-increment:n;content:counter(n);flex:none;width:44px;height:44px;border-radius:50%;background:#e0a93f;display:grid;place-items:center;font-weight:800}
 article svg{width:84px;height:84px}article{box-shadow:0 6px 20px #7a3a3a14}
 .fim{background:#f6d9d2;border-radius:26px;padding:36px 18px;margin-top:56px}
-</style></head><body>
+</style><!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '3499539050232691');
+fbq('track', 'PageView');
+fbq('track', 'ViewContent', {content_name: 'E-book Crochê, Bordado, Tricô e Renda', value: 189.90, currency: 'BRL'});
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=3499539050232691&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head><body>
 <header class="wrap"><span class="tag">E-book digital</span>
 <h1>Faça com as suas mãos <em>peças que encantam</em></h1>
 <p>Instruções e padrões de crochê, bordado, tricô e renda reunidos em um só e-book.</p>
@@ -55,8 +73,17 @@ article svg{width:84px;height:84px}article{box-shadow:0 6px 20px #7a3a3a14}
 <section><h2>E ainda</h2><ul><li>Alfabetos para monogramas</li><li>Iniciais e monogramas para aplicar no trabalho</li><li>Padrões de tricô e rede</li><li>Padrões de renda de ponto</li></ul></section>
 <section><h2>Dúvidas</h2>
 <details><summary>É um livro físico?</summary><p>Não. É um produto digital (e-book).</p></details>
-<details><summary>Como faço a compra?</summary><p>Toque em "Comprar agora". O preço e o pagamento aparecem na Hotmart.</p></details></section>
-<section class="fim"><h2>Pronta para o próximo ponto?</h2><p>Veja o preço e finalize pela Hotmart.</p><a class="btn" href="https://go.hotmart.com/O109230766F?dp=1" target="_blank" rel="noopener">Quero o meu e-book</a></section>
+<details><summary>Como faço a compra?</summary><p>Toque em "Quero o meu e-book". O valor é R$ 189,90 e o pagamento é feito na Hotmart.</p></details></section>
+<section class="fim"><h2>Pronta para o próximo ponto?</h2><p>Crochê, bordado, tricô e renda em um só e-book, por R$ 189,90. Finalize pela Hotmart.</p><p style="font-size:1.6rem;font-weight:700;margin:0 0 12px">R$ 189,90</p><a class="btn" href="https://go.hotmart.com/O109230766F?dp=1" target="_blank" rel="noopener">Quero o meu e-book</a></section>
 </main><footer>Produto de Rosimeire Sales de Oliveira Souza, vendido pela Hotmart.</footer>
 <a class="btn fixo" href="https://go.hotmart.com/O109230766F?dp=1" target="_blank" rel="noopener">Comprar agora</a>
+<script>
+document.querySelectorAll('a[href*="hotmart"]').forEach(function (link) {
+  link.addEventListener('click', function () {
+    if (window.fbq) {
+      fbq('track', 'InitiateCheckout', {content_name: 'E-book Crochê, Bordado, Tricô e Renda', value: 189.90, currency: 'BRL'});
+    }
+  });
+});
+</script>
 </body></html>
