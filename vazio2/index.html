@@ -29,108 +29,236 @@ fbq('track', 'ViewContent', {content_name: 'Vazio e Crise Existencial', value: 1
 </script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=3499539050232691&ev=PageView&noscript=1"></noscript>
 <!-- End Meta Pixel Code -->
+
 <style>
-  :root{--bg:#0f1411;--card:#182019;--line:#2a352c;--ink:#f2efe7;--muted:#b9beb2;--accent:#7fb08c;--cta:#2e9e5b;--cta-dark:#24804a}
+  :root{--navy:#07203F;--navy2:#0A2E5C;--blue:#0F6FA8;--light:#EEF4F9;--yellow:#F5B301;--green:#16A34A;--ink:#4A5E73;--border:#D8E4EF}
   *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
-  .wrap{max-width:640px;margin:0 auto;padding:0 18px 120px}
-  .topbar{background:var(--cta-dark);text-align:center;padding:10px 14px;font-weight:700;font-size:.92rem}
-  header{text-align:center;padding:40px 0 10px}
-  .kicker{letter-spacing:.2em;text-transform:uppercase;font-size:.72rem;color:var(--accent);margin-bottom:14px}
-  h1{font-family:Georgia,serif;font-size:2.2rem;line-height:1.2;font-weight:600}
-  h1 em{color:var(--accent)}
-  .subtitle{margin-top:14px;font-size:1.05rem;color:var(--muted)}
-  .cover{margin:28px auto 6px;width:230px;background:linear-gradient(160deg,#223528,#141d16);border:1px solid var(--line);border-radius:10px;padding:34px 20px;text-align:center;box-shadow:0 18px 40px rgba(0,0,0,.45)}
-  .cover .ct{font-family:Georgia,serif;font-size:1.45rem;line-height:1.3}
-  .cover .cs{margin-top:10px;font-size:.82rem;color:var(--muted)}
-  .cover .ca{margin-top:22px;letter-spacing:.14em;text-transform:uppercase;font-size:.75rem;color:var(--accent)}
-  .btn{display:block;text-align:center;background:var(--cta);color:#fff;font-weight:800;font-size:1.08rem;padding:17px 20px;border-radius:12px;text-decoration:none;margin:18px 0 8px}
-  .micro{text-align:center;font-size:.86rem;color:var(--muted)}
-  section{margin-top:38px}
-  h2{font-family:Georgia,serif;font-size:1.55rem;line-height:1.3;margin-bottom:14px}
-  p{margin-bottom:14px;color:#e6e2d6}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
-  ul.check{list-style:none}
-  ul.check li{padding:9px 0 9px 34px;position:relative;border-bottom:1px solid var(--line)}
-  ul.check li:last-child{border-bottom:none}
-  ul.check li::before{content:"\2713";position:absolute;left:4px;color:var(--accent);font-weight:800}
-  ul.check b{display:block}
-  ul.check span{color:var(--muted);font-size:.94rem}
-  .offer{text-align:center}
-  .offer .de{color:var(--muted);text-decoration:line-through;font-size:1.05rem}
-  .offer .por{font-size:.95rem;color:var(--muted);margin-top:6px}
-  .offer .preco{font-family:Georgia,serif;font-size:3.2rem;line-height:1.1;color:#fff}
-  .offer .obs{color:var(--muted);font-size:.92rem}
-  .faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:10px}
-  .faq summary{font-weight:700;cursor:pointer}
-  .faq p{margin:10px 0 0;color:var(--muted)}
-  .aviso{background:#1d1710;border:1px solid #4a3a22;border-radius:12px;padding:18px;font-size:.94rem}
-  .sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(15,20,17,.97);border-top:1px solid var(--line);padding:12px 16px;display:flex;align-items:center;justify-content:center;gap:16px}
-  .sticky .sp{font-family:Georgia,serif;font-size:1.35rem}
-  .sticky .sp s{color:var(--muted);font-size:.95rem;margin-right:6px}
-  .sticky a{background:var(--cta);color:#fff;font-weight:800;padding:13px 22px;border-radius:10px;text-decoration:none}
+  body{font-family:Inter,Helvetica,Arial,sans-serif;color:var(--ink);line-height:1.55;background:#fff}
+  .cond{font-family:"Barlow Condensed","Archivo Narrow",Helvetica,Arial,sans-serif}
+  .topbar{background:var(--navy);color:var(--yellow);text-align:center;padding:10px 14px;font-weight:800;text-transform:uppercase;font-size:.85rem;letter-spacing:.04em}
+  .wrap{max-width:640px;margin:0 auto;padding:0 20px}
+  section{padding:60px 0}
+  .hero{background:linear-gradient(180deg,#DCEBF6,#fff);text-align:center;padding:44px 0 56px}
+  .pill{display:inline-block;background:#fff;border-radius:999px;box-shadow:0 4px 16px rgba(7,32,63,.12);padding:9px 18px;font-weight:800;text-transform:uppercase;font-size:.78rem;color:var(--navy);letter-spacing:.06em}
+  .pill i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--yellow);margin-right:8px}
+  h1,h2{font-family:"Barlow Condensed","Archivo Narrow",Helvetica,Arial,sans-serif;font-weight:800;line-height:1.05;color:var(--navy);text-align:center}
+  h1{font-size:2.7rem;margin:22px 0 18px}
+  h2{font-size:2.1rem;margin-bottom:16px}
+  h1 em,h2 em{font-style:normal;color:var(--blue)}
+  .dark h2{color:#fff}.dark h2 em{color:var(--yellow)}
+  .eyebrow{text-align:center;text-transform:uppercase;font-weight:800;font-size:.78rem;letter-spacing:.12em;color:var(--blue);margin-bottom:12px}
+  .dark .eyebrow{color:var(--yellow)}
+  .sub{text-align:center;font-size:1.05rem;max-width:520px;margin:0 auto}
+  .sub b{color:var(--navy)}
+  .cover{margin:30px auto;width:250px;background:linear-gradient(160deg,var(--navy2),var(--navy));border-radius:14px;padding:40px 22px;text-align:center;color:#fff;box-shadow:0 22px 44px rgba(7,32,63,.35)}
+  .cover .ct{font-family:Georgia,serif;font-size:1.6rem;line-height:1.3}
+  .cover .cs{margin-top:12px;font-size:.85rem;color:#B9C9DA}
+  .cover .ca{margin-top:26px;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;color:var(--yellow);font-weight:700}
+  .btn{display:block;text-align:center;color:#fff;font-family:"Barlow Condensed",Helvetica,Arial,sans-serif;font-weight:800;text-transform:uppercase;font-size:1.3rem;letter-spacing:.03em;padding:18px 20px;border-radius:15px;text-decoration:none;margin:22px 0 10px;background:linear-gradient(180deg,#22C55E,#0E9F5A);box-shadow:0 5px 0 #0B7A45}
+  .btn.blue{background:linear-gradient(180deg,#1280B8,#0A4E7E);box-shadow:0 5px 0 #073A5E}
+  .micro{text-align:center;font-size:.88rem}
+  .checks{list-style:none;text-align:left;max-width:440px;margin:20px auto 0}
+  .checks li{padding:7px 0 7px 36px;position:relative;font-weight:600;color:var(--navy)}
+  .checks li::before{content:"✓";position:absolute;left:0;top:5px;width:24px;height:24px;border-radius:50%;background:var(--green);color:#fff;text-align:center;line-height:24px;font-size:.85rem}
+  .stats{background:#fff;border:1px solid var(--border);border-radius:16px;display:grid;grid-template-columns:1fr 1fr;margin-top:28px;overflow:hidden}
+  .stats div{padding:20px 10px;text-align:center;border-bottom:1px solid var(--border)}
+  .stats div:nth-child(odd){border-right:1px solid var(--border)}
+  .stats div:nth-last-child(-n+2){border-bottom:none}
+  .stats b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:2rem;color:var(--blue);line-height:1}
+  .stats span{font-size:.82rem;font-weight:700;color:var(--navy)}
+  .pain{background:#FFF8E6;border:1px solid #F0D48A;border-radius:16px;padding:18px 18px 18px 54px;position:relative;margin-bottom:14px;font-weight:700;color:var(--navy);text-align:left}
+  .pain::before{content:"⚠";position:absolute;left:18px;top:16px;color:#D99A00;font-size:1.2rem}
+  .center{text-align:center}
+  .light{background:var(--light)}
+  .dark{background:var(--navy);color:#B9C9DA}
+  .dark p{text-align:center}
+  .dcard{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:20px 20px 20px 58px;position:relative;margin-bottom:14px;text-align:left}
+  .dcard::before{content:"✦";position:absolute;left:20px;top:18px;color:var(--yellow);font-size:1.2rem}
+  .dcard b{display:block;color:#fff;margin-bottom:4px}
+  .wcard{background:#fff;border:1px solid var(--border);border-radius:16px;padding:20px 20px 20px 58px;position:relative;margin-bottom:14px;text-align:left}
+  .wcard::before{content:"✓";position:absolute;left:18px;top:18px;width:26px;height:26px;border-radius:50%;background:var(--green);color:#fff;text-align:center;line-height:26px;font-weight:800}
+  .wcard b{display:block;color:var(--navy);font-weight:800}
+  .maincard{background:#E3EFF8;border:1px solid #BFD8EC;border-radius:22px;padding:26px 20px;text-align:center}
+  .seal{display:inline-block;background:var(--blue);color:#fff;border-radius:999px;padding:7px 16px;font-weight:800;text-transform:uppercase;font-size:.75rem;letter-spacing:.06em}
+  .maincard h3{font-family:"Barlow Condensed",sans-serif;font-size:1.9rem;color:var(--navy);margin:14px 0 6px}
+  .inner{background:#fff;border-radius:16px;padding:10px 20px;margin-top:18px;text-align:left}
+  .inner li{list-style:none;padding:13px 0 13px 32px;position:relative;border-bottom:1px solid var(--border);font-weight:600;color:var(--navy)}
+  .inner li:last-child{border-bottom:none}
+  .inner li::before{content:"✓";position:absolute;left:2px;color:var(--green);font-weight:800}
+  .stack{border:1.5px dashed rgba(255,255,255,.45);border-radius:16px;padding:20px;margin-bottom:26px}
+  .stack .row{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px dotted rgba(255,255,255,.35);color:#DCE8F4}
+  .stack .row s{color:#FFD9D4}
+  .stack .total{display:flex;justify-content:space-between;padding-top:14px;font-weight:800;color:#fff}
+  .stack .total s{color:#7EE2B8;font-size:1.3rem}
+  .offer{background:#fff;border:2px solid var(--blue);border-radius:22px;padding:30px 22px;text-align:center;position:relative;margin-top:18px}
+  .offer .seal{position:absolute;top:-15px;left:50%;transform:translateX(-50%);white-space:nowrap}
+  .offer h3{font-family:"Barlow Condensed",sans-serif;font-size:1.9rem;color:var(--navy);margin:8px 0 14px}
+  .offer .row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border);color:var(--navy);font-weight:600;text-align:left}
+  .offer .row s{color:#D92D20}
+  .offer .row .inc{color:var(--green);font-weight:800}
+  .price{margin-top:20px}
+  .price .de{font-size:.95rem}
+  .price .de s{color:#D92D20}
+  .price .big{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:4.2rem;line-height:1;color:var(--navy)}
+  .seals{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:18px}
+  .seals div{font-size:.72rem;font-weight:800;text-transform:uppercase;color:var(--navy);text-align:center}
+  .seals b{display:block;font-size:1.5rem;margin-bottom:4px}
+  .shield{background:#fff;border:1px solid var(--border);border-radius:20px;padding:34px 24px;text-align:center}
+  .shield .ic{font-size:3rem;color:var(--green)}
+  .step{background:#fff;border:1px solid var(--border);border-radius:16px;padding:28px 22px;text-align:center;margin-bottom:16px;position:relative}
+  .step .n{position:absolute;top:14px;left:14px;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;line-height:32px}
+  .step .ic{font-size:2.2rem;color:var(--green)}
+  .step b{display:block;color:var(--navy);font-size:1.1rem;margin:10px 0 6px}
+  .faq h2{text-align:left}
+  .faq details{background:#fff;border:1px solid var(--border);border-radius:16px;padding:20px;margin-bottom:12px}
+  .faq summary{font-weight:800;color:var(--navy);cursor:pointer}
+  .faq p{margin-top:10px}
+  .closing{background:#04182E;color:#B9C9DA;text-align:center}
+  .closing .ic{font-size:2.6rem;color:var(--yellow)}
+  footer{background:#03101F;color:#7E93A9;text-align:center;padding:30px 20px;font-size:.82rem}
+  .aviso{max-width:640px;margin:0 auto;padding:0 20px 50px;font-size:.9rem}
 </style>
 </head>
 <body>
-<div class="topbar">\u26a1 Preço de lançamento: de R$ 47,00 por R$ 17,00</div>
-<div class="wrap">
-  <header>
-    <div class="kicker">E-book · 50 capítulos · acesso imediato</div>
-    <h1>Depressão não é falta de fé.<br><em>O vazio tem nome, e pode ser atravessado.</em></h1>
-    <p class="subtitle">Um guia de leitura calma para entender a crise existencial, reencontrar sentido com Viktor Frankl e unir fé e saúde emocional sem culpa.</p>
-    <div class="cover" aria-label="Capa do livro">
-      <div class="ct">Vazio e Crise<br>Existencial</div>
-      <div class="cs">Uma jornada de 50 capítulos através da restauração</div>
-      <div class="ca">Samuel Soares</div>
+<div class="topbar">⚡ Preço de lançamento: de R$ 47,00 por R$ 17,00</div>
+
+<header class="hero"><div class="wrap">
+  <span class="pill"><i></i>Vazio e Crise Existencial</span>
+  <h1>Depressão não é falta de fé. <em>O vazio tem nome, e pode ser atravessado.</em></h1>
+  <div class="cover"><div class="ct">Vazio e Crise<br>Existencial</div><div class="cs">Uma jornada de 50 capítulos através da restauração</div><div class="ca">Samuel Soares</div></div>
+  <p class="sub">Os <b>50 capítulos</b> unem saúde emocional, a logoterapia de <b>Viktor Frankl</b> e a fé cristã para você entender o que sente e reencontrar sentido, um capítulo por vez.</p>
+  <a class="btn blue" href="https://go.hotmart.com/S107319016M">Quero o meu e-book →</a>
+  <p class="micro">Acesso digital imediato após a confirmação do pagamento</p>
+  <ul class="checks">
+    <li>50 capítulos curtos, leitura no celular</li>
+    <li>Reflexão prática ao fim de cada capítulo</li>
+    <li>Pagamento único via Pix ou cartão</li>
+  </ul>
+  <div class="stats">
+    <div><b>50</b><span>capítulos</span></div>
+    <div><b>50</b><span>reflexões práticas</span></div>
+    <div><b>3</b><span>pilares: mente, sentido e fé</span></div>
+    <div><b>R$ 17</b><span>pagamento único</span></div>
+  </div>
+</div></header>
+
+<section><div class="wrap">
+  <h2>Você reconhece <em>esse silêncio?</em></h2>
+  <div class="pain">Acordar cansado mesmo depois de dormir a noite inteira</div>
+  <div class="pain">Sentir um vazio no meio da casa cheia e das conversas</div>
+  <div class="pain">Ouvir que é falta de fé, quando você já tentou de tudo</div>
+  <div class="pain">A mente acelerada, ruminando as mesmas perguntas</div>
+  <div class="pain">Perder o prazer nas coisas que antes tinham cor</div>
+  <div class="pain">Não saber qual é o próximo passo, nem por onde começar</div>
+  <p class="center">Este livro foi escrito para esse momento: compreender, reconstruir e manter o cuidado.</p>
+</div></section>
+
+<section class="dark"><div class="wrap">
+  <div class="eyebrow">O caminho do livro</div>
+  <h2>Um mapa em <em>quatro movimentos</em></h2>
+  <div class="dcard"><b>Compreender o corpo e a mente</b>Neurobiologia da depressão, cansaço, sono e névoa cognitiva, explicados sem jargão.</div>
+  <div class="dcard"><b>Reencontrar sentido</b>O vácuo existencial de Viktor Frankl e os caminhos da logoterapia.</div>
+  <div class="dcard"><b>Fé sem culpa</b>Por que depressão não é falta de fé, e como fé e cuidado profissional caminham juntos.</div>
+  <div class="dcard"><b>Reconstruir a rotina</b>Autocompaixão, limites, micro-vitórias e o ciclo da ruminação.</div>
+  <p>Cada capítulo termina com uma reflexão prática, para fazer no seu ritmo.</p>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">Para quem é</div>
+  <h2>Esta leitura é <em>para você</em> se...</h2>
+  <div class="wcard"><b>Busca entender o vazio</b>Quer profundidade, sem respostas prontas e sem pressa.</div>
+  <div class="wcard"><b>Quer unir fé e saúde emocional</b>Sem culpa e sem abandonar o cuidado profissional.</div>
+  <div class="wcard"><b>Acompanha alguém nessa travessia</b>Quer compreender melhor o que a pessoa vive.</div>
+  <a class="btn" href="https://go.hotmart.com/S107319016M">Quero começar a leitura →</a>
+</div></section>
+
+<section class="light"><div class="wrap">
+  <div class="eyebrow">O que você recebe</div>
+  <h2>Um guia completo para <em>atravessar o vazio</em></h2>
+  <div class="maincard">
+    <span class="seal">Acesso imediato</span>
+    <h3>Vazio e Crise Existencial</h3>
+    <p>50 capítulos de leitura calma, com reflexão prática em cada um.</p>
+    <ul class="inner">
+      <li>50 capítulos curtos e diretos</li>
+      <li>Saúde emocional sem jargão</li>
+      <li>Logoterapia de Viktor Frankl</li>
+      <li>Fé cristã sem culpa</li>
+      <li>Autocompaixão, limites e rotina</li>
+      <li>Reflexão prática em cada capítulo</li>
+      <li>Leitura no celular, tablet ou computador</li>
+      <li>Entrega imediata pela Hotmart</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+  <div class="eyebrow">Condição de lançamento</div>
+  <h2>O que entra <em>no seu acesso</em></h2>
+  <div class="stack">
+    <div class="row"><span>E-book completo, 50 capítulos</span><s>R$ 47,00</s></div>
+    <div class="row"><span>50 reflexões práticas</span><span>incluído</span></div>
+    <div class="row"><span>Acesso imediato pela Hotmart</span><span>incluído</span></div>
+    <div class="total"><span>VALOR TOTAL</span><s>R$ 47,00</s></div>
+  </div>
+  <div class="offer">
+    <span class="seal">Pacote completo</span>
+    <h3>Vazio e Crise Existencial</h3>
+    <div class="row"><span>E-book, 50 capítulos</span><s>R$ 47,00</s></div>
+    <div class="row"><span>Reflexões práticas</span><span class="inc">INCLUÍDO</span></div>
+    <div class="row"><span>Acesso imediato</span><span class="inc">INCLUÍDO</span></div>
+    <div class="price">
+      <div class="de">De <s>R$ 47,00</s> por apenas</div>
+      <div class="big">R$ 17,00</div>
+      <p>à vista, pagamento único · menos de R$ 0,35 por capítulo</p>
     </div>
-    <a class="btn" href="https://go.hotmart.com/S107319016M">QUERO O MEU E-BOOK · R$ 17,00</a>
-    <p class="micro">Compra segura pela Hotmart · Pix ou cartão · leitura no celular</p>
-  </header>
-  <section>
-    <h2>Você reconhece esse silêncio?</h2>
-    <p>Ele aparece no meio da casa cheia, no meio do trabalho, no meio de uma conversa em que todos riem. Algo que antes tinha cor passou a ter o mesmo tom cinzento de tudo, e a pergunta que surge, baixinho, é: <em>“para quê?”</em></p>
-    <p>Este livro foi escrito para esse momento. Não é uma promessa de cura rápida: é um mapa para compreender o que você sente, reconstruir a rotina e manter o cuidado, um capítulo por vez.</p>
-  </section>
-  <section>
-    <h2>O que você recebe</h2>
-    <div class="card"><ul class="check">
-      <li><b>50 capítulos curtos</b><span>Leitura leve no celular, tablet ou computador, no seu ritmo.</span></li>
-      <li><b>O cérebro e o corpo</b><span>Neurobiologia da depressão, cansaço, sono, sintomas físicos e névoa cognitiva, sem jargão.</span></li>
-      <li><b>Sentido, com Viktor Frankl</b><span>O vácuo existencial e os caminhos da logoterapia para reencontrar propósito.</span></li>
-      <li><b>Fé sem culpa</b><span>Por que depressão não é falta de fé, e como fé e cuidado profissional caminham juntos.</span></li>
-      <li><b>Reconstrução prática</b><span>Autocompaixão, limites, rotina, micro-vitórias e o ciclo da ruminação.</span></li>
-      <li><b>Reflexão prática em cada capítulo</b><span>Um exercício curto ao fim de cada capítulo, sem pressa e sem cobrança.</span></li>
-      <li><b>Acesso imediato</b><span>Pagamento e entrega pela Hotmart logo após a compra.</span></li>
-    </ul></div>
-  </section>
-  <section>
-    <h2>Para quem é esta leitura</h2>
-    <p>Para quem busca entender o vazio existencial com profundidade, para quem quer unir fé e saúde emocional sem culpa, e para quem acompanha alguém nessa travessia e quer compreender melhor o que a pessoa vive.</p>
-    <a class="btn" href="https://go.hotmart.com/S107319016M">QUERO COMEÇAR A LEITURA</a>
-    <p class="micro">Pagamento único · sem mensalidade</p>
-  </section>
-  <section>
-    <h2>Sobre o autor</h2>
-    <p>Samuel Soares escreveu este livro a partir da própria travessia pelo vazio existencial, unindo o que aprendeu sobre saúde emocional, a logoterapia de Viktor Frankl e a fé cristã. Não é um manual de respostas prontas: é um mapa de leitura calma, capítulo a capítulo.</p>
-  </section>
-  <section class="offer"><div class="card">
-    <div class="de">De R$ 47,00</div>
-    <div class="por">por apenas</div>
-    <div class="preco">R$ 17,00</div>
-    <p class="obs">Pagamento único, sem mensalidade.<br>Menos de R$ 0,35 por capítulo.</p>
-    <a class="btn" href="https://go.hotmart.com/S107319016M">QUERO O MEU E-BOOK AGORA</a>
-    <p class="micro">Acesso imediato · Pix ou cartão · compra pela Hotmart</p>
-  </div></section>
-  <section class="faq">
-    <h2>Dúvidas frequentes</h2>
-    <details><summary>É um livro físico?</summary><p>Não. É um produto digital (e-book), entregue pela Hotmart após a compra, para ler no celular, tablet ou computador.</p></details>
-    <details><summary>Como faço a compra?</summary><p>Toque em qualquer botão desta página. O valor é R$ 17,00 e o pagamento é feito na Hotmart, via Pix ou cartão.</p></details>
-    <details><summary>Quando recebo o acesso?</summary><p>Logo após a confirmação do pagamento, a Hotmart libera o acesso ao e-book.</p></details>
-    <details><summary>O livro substitui terapia ou tratamento?</summary><p>Não. Ele é um material de apoio e reflexão e não substitui diagnóstico, tratamento ou acompanhamento de médicos e psicólogos.</p></details>
-  </section>
-  <section><div class="aviso"><b>Um aviso importante.</b> Se você estiver em sofrimento intenso, ou tiver pensamentos de acabar com a própria vida, procure ajuda agora: ligue <b>188</b> (CVV, 24 horas, gratuito) ou <b>192</b> (SAMU) em caso de emergência. Procure também um pronto-atendimento, uma unidade básica de saúde, um CAPS ou uma pessoa de confiança que possa ficar com você.</div></section>
-</div>
-<div class="sticky"><span class="sp"><s>R$ 47</s>R$ 17,00</span><a href="https://go.hotmart.com/S107319016M">Quero o meu</a></div>
+    <a class="btn" href="https://go.hotmart.com/S107319016M">Quero o pacote completo →</a>
+    <p class="micro">Acesso imediato · Pagamento digital</p>
+    <div class="seals">
+      <div><b>⚡</b>Acesso imediato</div>
+      <div><b>🔒</b>Compra segura</div>
+      <div><b>📱</b>Leitura no celular</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="light"><div class="wrap">
+  <div class="shield">
+    <div class="ic">🛡</div>
+    <h2>Compra protegida <em>pela Hotmart</em></h2>
+    <p>Pagamento e entrega feitos pela Hotmart, a maior plataforma de produtos digitais do Brasil. Você recebe o acesso logo após a confirmação do pagamento.</p>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">Como funciona</div>
+  <h2>Comece em <em>três passos</em></h2>
+  <div class="step"><span class="n">1</span><div class="ic">🛒</div><b>Toque no botão</b>Você vai para o pagamento seguro da Hotmart.</div>
+  <div class="step"><span class="n">2</span><div class="ic">💳</div><b>Pague via Pix ou cartão</b>Pagamento único de R$ 17,00, sem mensalidade.</div>
+  <div class="step"><span class="n">3</span><div class="ic">📖</div><b>Leia na hora</b>Acesso liberado no celular, tablet ou computador.</div>
+</div></section>
+
+<section class="faq"><div class="wrap">
+  <h2>Dúvidas frequentes</h2>
+  <details><summary>É um livro físico?</summary><p>Não. É um produto digital (e-book), entregue pela Hotmart após a compra.</p></details>
+  <details><summary>Como faço a compra?</summary><p>Toque em qualquer botão desta página. O valor é R$ 17,00 e o pagamento é feito na Hotmart, via Pix ou cartão.</p></details>
+  <details><summary>Quando recebo o acesso?</summary><p>Logo após a confirmação do pagamento, a Hotmart libera o acesso ao e-book.</p></details>
+  <details><summary>Quem escreveu o livro?</summary><p>Samuel Soares, a partir da própria travessia pelo vazio existencial, unindo saúde emocional, logoterapia e fé cristã.</p></details>
+  <details><summary>O livro substitui terapia ou tratamento?</summary><p>Não. Ele é um material de apoio e reflexão e não substitui diagnóstico, tratamento ou acompanhamento de médicos e psicólogos.</p></details>
+</div></section>
+
+<section class="closing"><div class="wrap">
+  <div class="ic">✦</div>
+  <div class="eyebrow">Comece hoje</div>
+  <h2>O próximo capítulo da sua história <em>pode começar agora</em></h2>
+  <a class="btn" href="https://go.hotmart.com/S107319016M">Quero o meu e-book →</a>
+  <p class="micro">R$ 17,00 · pagamento único · acesso imediato</p>
+</div></section>
+
+<div class="aviso" style="padding-top:36px"><b>Um aviso importante.</b> Se você estiver em sofrimento intenso, ou tiver pensamentos de acabar com a própria vida, procure ajuda agora: ligue <b>188</b> (CVV, 24 horas, gratuito) ou <b>192</b> (SAMU) em caso de emergência. Procure também um pronto-atendimento, uma unidade básica de saúde, um CAPS ou uma pessoa de confiança que possa ficar com você.</div>
+
+<footer>© Samuel Soares · Vazio e Crise Existencial<br>Material de apoio e reflexão. Não substitui acompanhamento profissional.</footer>
+
 <script>
 document.querySelectorAll('a[href*="go.hotmart.com"]').forEach(function(a){
   a.addEventListener('click', function(){
